@@ -1,0 +1,625 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <title>Legado 3D — Impresión 3D & Decoración</title>
+    <meta name="description"
+          content="Legado 3D: impresión 3D de piezas decorativas, prototipos y objetos a medida. Cotización rápida y asesoría."/>
+    <meta name="theme-color" content="#0b0d12"/>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="assets/css/styles.css"/>
+</head>
+
+<body>
+<!-- Topbar -->
+<!--  <div class="topbar">-->
+<!--    <div class="container topbar__inner">-->
+<!--      <div class="topbar__left">-->
+<!--        <span class="pill pill&#45;&#45;ghost">📦 Envíos nacionales</span>-->
+<!--        <span class="sep"></span>-->
+<!--        <span class="muted">⏱️ Respuesta en 60 minutos</span>-->
+<!--      </div>-->
+<!--      <div class="topbar__right">-->
+<!--        <a class="toplink" href="#contacto">Contacto</a>-->
+<!--        <a class="toplink" href="#faq">FAQ</a>-->
+<!--      </div>-->
+<!--    </div>-->
+<!--  </div>-->
+
+<!-- Header -->
+<header class="header" id="inicio">
+    <div class="container header__inner">
+        <a class="brand" href="#inicio" aria-label="Legado 3D">
+        <span class="brand__mark" aria-hidden="true">
+          <img src="./assets/img/logo.jpeg" alt="Impresión 3D 1">
+        </span>
+            <span class="brand__text">
+          <strong>Legado 3D</strong>
+          <span class="brand__tag">Impresión 3D • Decoración • Prototipos</span>
+        </span>
+        </a>
+
+        <nav class="nav" aria-label="Navegación principal">
+            <button class="nav__toggle" type="button" aria-label="Abrir menú" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+
+            <ul class="nav__list" id="navList">
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#trabajos">Trabajos</a></li>
+                <li><a href="#proceso">Proceso</a></li>
+                <li><a href="#produccion">Producción</a></li>
+                <li><a href="#contacto" class="btn btn--sm btn--ghost">Cotizar</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<!-- Hero -->
+<main>
+    <section class="hero">
+        <div class="hero__bg" aria-hidden="true"></div>
+
+        <div class="container hero__grid">
+            <div class="hero__content">
+                <div class="hero__badge">
+                    <span class="dot"></span>
+                    <span>Diseño + Impresión 3D a medida</span>
+                </div>
+
+                <h1>Tu idea, convertida en <span class="accent">objeto real</span> en 3D.</h1>
+
+                <p class="lead">
+                    Creamos piezas decorativas, prototipos y objetos personalizados con acabados profesionales.
+                    Desde una maqueta hasta un set de decoración completo.
+                </p>
+
+                <ul class="hero__bullets">
+                    <li>✅ Asesoría gratuita</li>
+                    <li>✅ Materiales: PLA, PETG, resina (según proyecto)</li>
+                    <li>✅ Pintura, lijado y acabados bajo pedido</li>
+                </ul>
+
+                <div class="hero__cta">
+                    <a class="btn btn--primary" href="#contacto">Pedir cotización</a>
+                    <a class="btn btn--ghost" href="#trabajos">Ver ejemplos</a>
+                </div>
+
+                <div class="hero__social">
+                    <span class="muted">Síguenos:</span>
+                    <a class="iconbtn" href="#" aria-label="Instagram">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm10 2H7a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3zm-5 4a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm5.5-2.1a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"/>
+                        </svg>
+                    </a>
+                    <a class="iconbtn" href="#" aria-label="TikTok">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M16 3c.7 2.6 2.3 4.2 5 5v4c-2.1 0-3.9-.6-5-1.6V16a6 6 0 1 1-6-6c.4 0 .7 0 1 .1v4.2a2.2 2.2 0 1 0 1.8 2.1V3h3.2z"/>
+                        </svg>
+                    </a>
+                    <a class="iconbtn" href="#" aria-label="YouTube">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M21.6 7.2a3 3 0 0 0-2.1-2.1C17.7 4.6 12 4.6 12 4.6s-5.7 0-7.5.5A3 3 0 0 0 2.4 7.2 31 31 0 0 0 2 12a31 31 0 0 0 .4 4.8 3 3 0 0 0 2.1 2.1c1.8.5 7.5.5 7.5.5s5.7 0 7.5-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 22 12a31 31 0 0 0-.4-4.8zM10 15.5v-7l6 3.5-6 3.5z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Form -->
+            <!--        <aside class="card card&#45;&#45;form" id="cotizar" aria-label="Formulario de cotización">-->
+            <!--          <div class="card__head">-->
+            <!--            <h2>Cotiza tu proyecto</h2>-->
+            <!--            <p class="muted">Te respondemos en ~60 minutos (horario hábil).</p>-->
+            <!--          </div>-->
+
+            <!--          <form class="form" id="quoteForm">-->
+            <!--            <div class="grid2">-->
+            <!--              <label class="field">-->
+            <!--                <span>Nombre</span>-->
+            <!--                <input name="name" type="text" placeholder="Tu nombre" required />-->
+            <!--              </label>-->
+            <!--              <label class="field">-->
+            <!--                <span>WhatsApp</span>-->
+            <!--                <input name="phone" type="tel" placeholder="+591 ..." required />-->
+            <!--              </label>-->
+            <!--            </div>-->
+
+            <!--            <label class="field">-->
+            <!--              <span>Email</span>-->
+            <!--              <input name="email" type="email" placeholder="tucorreo@email.com" required />-->
+            <!--            </label>-->
+
+            <!--            <div class="grid2">-->
+            <!--              <label class="field">-->
+            <!--                <span>Tipo</span>-->
+            <!--                <select name="type" required>-->
+            <!--                  <option value="" selected disabled>Selecciona…</option>-->
+            <!--                  <option>Decoración</option>-->
+            <!--                  <option>Prototipo</option>-->
+            <!--                  <option>Repuesto / pieza técnica</option>-->
+            <!--                  <option>Figura / regalo</option>-->
+            <!--                  <option>Otro</option>-->
+            <!--                </select>-->
+            <!--              </label>-->
+
+            <!--              <label class="field">-->
+            <!--                <span>Entrega</span>-->
+            <!--                <select name="deadline" required>-->
+            <!--                  <option value="" selected disabled>Selecciona…</option>-->
+            <!--                  <option>24–48 horas</option>-->
+            <!--                  <option>3–5 días</option>-->
+            <!--                  <option>1–2 semanas</option>-->
+            <!--                  <option>Flexible</option>-->
+            <!--                </select>-->
+            <!--              </label>-->
+            <!--            </div>-->
+
+            <!--            <label class="field">-->
+            <!--              <span>Mensaje</span>-->
+            <!--              <textarea name="message" rows="4" placeholder="Cuéntanos medidas, uso, material deseado, referencias, etc." required></textarea>-->
+            <!--            </label>-->
+
+            <!--            <button class="btn btn&#45;&#45;primary btn&#45;&#45;block" type="submit">-->
+            <!--              Enviar solicitud-->
+            <!--            </button>-->
+
+            <!--            <p class="form__hint muted">-->
+            <!--              Al enviar aceptas ser contactado por Legado 3D.-->
+            <!--            </p>-->
+
+            <!--            <div class="form__note" role="status" aria-live="polite" id="formStatus"></div>-->
+            <!--          </form>-->
+            <!--        </aside>-->
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section" id="servicios">
+        <div class="container">
+            <div class="section__head">
+                <h2>Servicios de Legado 3D</h2>
+                <p class="muted">Un servicio completo para llevar tu idea desde el concepto hasta el acabado final.</p>
+            </div>
+
+            <div class="cards3">
+                <article class="service card">
+                    <div class="service__img"
+                         style="background-image:url('https://images.unsplash.com/photo-1626078293629-49d6b5db4f78?auto=format&fit=crop&w=1200&q=70');"></div>
+                    <div class="card__body">
+                        <h3>Impresión 3D de objetos & decoración</h3>
+                        <p class="muted">Piezas decorativas, organizadores, lámparas, macetas, arte funcional y más.</p>
+                        <ul class="list">
+                            <li>Precisión y consistencia</li>
+                            <li>Variedad de materiales</li>
+                            <li>Producción por lote</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="service card">
+                    <div class="service__img"
+                         style="background-image:url('https://images.unsplash.com/photo-1581091215367-59ab6b0b0b95?auto=format&fit=crop&w=1200&q=70');"></div>
+                    <div class="card__body">
+                        <h3>Modelado & reparación 3D</h3>
+                        <p class="muted">Convertimos bocetos, fotos o ideas en modelos listos para imprimir. También
+                            reparamos STL.</p>
+                        <ul class="list">
+                            <li>Modelado a medida</li>
+                            <li>Optimización de mallas</li>
+                            <li>Escalado y tolerancias</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="service card">
+                    <div class="service__img"
+                         style="background-image:url('https://images.unsplash.com/photo-1616161560417-66d4db5892ec?auto=format&fit=crop&w=1200&q=70');"></div>
+                    <div class="card__body">
+                        <h3>Post-proceso & acabados</h3>
+                        <p class="muted">Lijado, pintura, ensamblaje y acabados para un resultado premium.</p>
+                        <ul class="list">
+                            <li>Acabado mate / brillante</li>
+                            <li>Ensamble y pegado</li>
+                            <li>Preparación para exposición</li>
+                        </ul>
+                    </div>
+                </article>
+            </div>
+
+            <div class="banner banner--red">
+                <div>
+                    <h3>¿Tienes una referencia (imagen/link)?</h3>
+                    <p>Envíala por WhatsApp o adjúntala en tu mensaje. Te ayudamos a aterrizar medidas y materiales.</p>
+                </div>
+                <a class="btn btn--dark" href="#contacto">Quiero asesoría</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About / Stats -->
+    <section class="section section--alt" id="proceso">
+        <div class="container about__grid">
+            <div class="about__block card card--red">
+                <h2>Un equipo pequeño con grandes ambiciones</h2>
+                <p>
+                    En Legado 3D nos enfocamos en la calidad: buen diseño, impresión cuidada y acabados que
+                    se sienten profesionales.
+                </p>
+                <a class="btn btn--dark" href="#trabajos">Ver portafolio</a>
+            </div>
+
+            <div class="stats card">
+                <div class="stat">
+                    <div class="stat__num">9+</div>
+                    <div class="stat__label">materiales y variantes</div>
+                </div>
+                <div class="stat">
+                    <div class="stat__num">1000+</div>
+                    <div class="stat__label">piezas entregadas</div>
+                </div>
+                <div class="stat">
+                    <div class="stat__num">300+</div>
+                    <div class="stat__label">proyectos completados</div>
+                </div>
+
+                <div class="divider"></div>
+
+                <ol class="steps">
+                    <li><strong>Brief</strong> — Medidas, uso, referencia</li>
+                    <li><strong>Diseño</strong> — Modelado / ajustes</li>
+                    <li><strong>Impresión</strong> — Pruebas + producción</li>
+                    <li><strong>Acabado</strong> — Post-proceso (opcional)</li>
+                </ol>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio -->
+    <section class="section" id="trabajos">
+        <div class="container">
+            <div class="section__head section__head--row">
+                <div>
+                    <h2>Ejemplos de trabajos</h2>
+                    <p class="muted">Algunos tipos de piezas que solemos producir.</p>
+                </div>
+
+                <div class="chips" aria-label="Filtros de galería">
+                    <button class="chip is-active" type="button" data-filter="all">Todo</button>
+                    <button class="chip" type="button" data-filter="Decoración">Decoración</button>
+                    <button class="chip" type="button" data-filter="figuras">Figuras</button>
+                    <button class="chip" type="button" data-filter="tech">Técnico</button>
+                </div>
+            </div>
+
+            <div class="workgrid" id="workGrid">
+                <article class="work card" data-cat="decor">
+                    <div class="work__thumb"
+                         style="background-image:url('https://images.unsplash.com/photo-1616627981244-7b5b03a1e2f0?auto=format&fit=crop&w=1200&q=70');"></div>
+                    <div class="card__body">
+                        <h3>Set de decoración minimal</h3>
+                        <p class="muted">Piezas para estantería, escritorio o sala.</p>
+                        <span class="tag">Decoración</span>
+                    </div>
+                </article>
+
+                <article class="work card" data-cat="tech">
+                    <div class="work__thumb"
+                         style="background-image:url('https://images.unsplash.com/photo-1581090700227-1e37b190418e?auto=format&fit=crop&w=1200&q=70');"></div>
+                    <div class="card__body">
+                        <h3>Prototipo funcional</h3>
+                        <p class="muted">Validación de forma, encastre y tolerancias.</p>
+                        <span class="tag">Técnico</span>
+                    </div>
+                </article>
+
+                <article class="work card" data-cat="figuras">
+                    <div class="work__thumb"
+                         style="background-image:url('https://images.unsplash.com/photo-1618005198919-d3d4b5a92eee?auto=format&fit=crop&w=1200&q=70');"></div>
+                    <div class="card__body">
+                        <h3>Figura coleccionable</h3>
+                        <p class="muted">Listo para pintar o con acabado premium.</p>
+                        <span class="tag">Figuras</span>
+                    </div>
+                </article>
+
+                <article class="work card" data-cat="decor">
+                    <div class="work__thumb"
+                         style="background-image:url('https://images.unsplash.com/photo-1523413457470-965f4b8da87f?auto=format&fit=crop&w=1200&q=70');"></div>
+                    <div class="card__body">
+                        <h3>Organizadores & hogar</h3>
+                        <p class="muted">Soluciones útiles con buen diseño.</p>
+                        <span class="tag">Decoración</span>
+                    </div>
+                </article>
+
+                <article class="work card" data-cat="tech">
+                    <div class="work__thumb"
+                         style="background-image:url('https://images.unsplash.com/photo-1581092919535-7146c00b98f2?auto=format&fit=crop&w=1200&q=70');"></div>
+                    <div class="card__body">
+                        <h3>Repuestos y adaptadores</h3>
+                        <p class="muted">Piezas a medida para resolver el día a día.</p>
+                        <span class="tag">Técnico</span>
+                    </div>
+                </article>
+
+                <article class="work card" data-cat="figuras">
+                    <div class="work__thumb"
+                         style="background-image:url('https://images.unsplash.com/photo-1558655146-9f40138edfeb?auto=format&fit=crop&w=1200&q=70');"></div>
+                    <div class="card__body">
+                        <h3>Regalos personalizados</h3>
+                        <p class="muted">Nombres, logos, llaveros y más.</p>
+                        <span class="tag">Figuras</span>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Masonry gallery (finished projects) -->
+    <section class="section section--soft">
+        <div class="container">
+            <div class="section__head">
+                <h2>Fotos de proyectos terminados</h2>
+                <p class="muted">Un vistazo rápido a estilos, acabados y tamaños (reemplaza por tus fotos reales).</p>
+            </div>
+
+            <div class="masonry">
+                <!-- Use your own images here (assets/img/...) -->
+                <img class="masonry__img"
+                     src="https://images.unsplash.com/photo-1581092919559-31f9c2bfe0a1?auto=format&fit=crop&w=900&q=70"
+                     alt="Impresión 3D 1">
+                <img class="masonry__img"
+                     src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=900&q=70"
+                     alt="Impresión 3D 2">
+                <img class="masonry__img"
+                     src="https://images.unsplash.com/photo-1581092334651-ddf26d9cfb23?auto=format&fit=crop&w=900&q=70"
+                     alt="Impresión 3D 3">
+                <img class="masonry__img"
+                     src="https://images.unsplash.com/photo-1581092588429-0e314e1b1d69?auto=format&fit=crop&w=900&q=70"
+                     alt="Impresión 3D 4">
+                <img class="masonry__img"
+                     src="https://images.unsplash.com/photo-1611117775350-6ddf0a5e6b44?auto=format&fit=crop&w=900&q=70"
+                     alt="Impresión 3D 5">
+                <img class="masonry__img"
+                     src="https://images.unsplash.com/photo-1581092795360-fd1ca04f0952?auto=format&fit=crop&w=900&q=70"
+                     alt="Impresión 3D 6">
+                <img class="masonry__img"
+                     src="https://images.unsplash.com/photo-1581092160727-73b3fd0e1fbd?auto=format&fit=crop&w=900&q=70"
+                     alt="Impresión 3D 7">
+                <img class="masonry__img"
+                     src="https://images.unsplash.com/photo-1581092919676-1f7a1d06d6c4?auto=format&fit=crop&w=900&q=70"
+                     alt="Impresión 3D 8">
+                <img class="masonry__img"
+                     src="https://images.unsplash.com/photo-1581092919527-7b3d0c4f4e86?auto=format&fit=crop&w=900&q=70"
+                     alt="Impresión 3D 9">
+            </div>
+        </div>
+    </section>
+
+    <!-- Partners -->
+<!--    <section class="section" aria-label="Partners">-->
+<!--        <div class="container">-->
+<!--            <div class="section__head">-->
+<!--                <h2>Partners & materiales</h2>-->
+<!--                <p class="muted">Logos de ejemplo (reemplaza por tus partners reales).</p>-->
+<!--            </div>-->
+
+<!--            <div class="partners card">-->
+<!--                <div class="partner">WINKLE</div>-->
+<!--                <div class="partner">eSUN</div>-->
+<!--                <div class="partner">ALTWAYLAB</div>-->
+<!--                <div class="partner">ATOM</div>-->
+<!--                <div class="partner">Xometry</div>-->
+<!--                <div class="partner">Anycubic</div>-->
+<!--            </div>-->
+<!--        </div>-->
+<!--    </section>-->
+
+    <!-- Production -->
+    <section class="section" id="produccion">
+        <div class="container">
+            <div class="section__head">
+                <h2>Nuestra producción</h2>
+                <p class="muted">Muestra tu taller, máquinas y proceso. Puedes incrustar videos reales de YouTube.</p>
+            </div>
+
+            <div class="mediaGrid">
+                <div class="media card">
+                    <div class="ratio">
+                        <iframe
+                                src="https://www.youtube.com/embed/3m6m3Jm1x1k"
+                                title="Producción Legado 3D (video)"
+                                loading="lazy"
+                                referrerpolicy="strict-origin-when-cross-origin"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                                allowfullscreen>
+                        </iframe>
+                    </div>
+                    <div class="card__body">
+                        <h3>Impresión y calibración</h3>
+                        <p class="muted">Calidad constante desde la primera capa.</p>
+                    </div>
+                </div>
+
+                <div class="media card">
+                    <div class="ratio">
+                        <iframe
+                                src="https://www.youtube.com/embed/2qfP8y5W4bE"
+                                title="Post-proceso Legado 3D (video)"
+                                loading="lazy"
+                                referrerpolicy="strict-origin-when-cross-origin"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                                allowfullscreen>
+                        </iframe>
+                    </div>
+                    <div class="card__body">
+                        <h3>Post-proceso y acabados</h3>
+                        <p class="muted">Lijado, ensamblaje y pintura bajo pedido.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- FAQ -->
+    <section class="section section--soft" id="faq">
+        <div class="container">
+            <div class="section__head">
+                <h2>Preguntas frecuentes</h2>
+                <p class="muted">Respuestas claras para acelerar la decisión.</p>
+            </div>
+
+            <div class="faq">
+                <details class="faq__item card" >
+                    <summary>¿Qué necesito para pedir una impresión?</summary>
+                    <div class="faq__content">
+                        <p>
+                            Idealmente: <strong>medidas</strong>, uso (decorativo o funcional),
+                            <strong>material</strong> deseado,
+                            y una referencia (foto/link). Si tienes un archivo STL/OBJ también sirve.
+                        </p>
+                    </div>
+                </details>
+
+                <details class="faq__item card">
+                    <summary>¿Hacen diseño 3D desde cero?</summary>
+                    <div class="faq__content">
+                        <p>
+                            Sí. Podemos modelar a partir de bocetos, fotos o una idea. Te mostramos avances y ajustamos
+                            hasta que quede listo.
+                        </p>
+                    </div>
+                </details>
+
+                <details class="faq__item card">
+                    <summary>¿Cuánto tarda un pedido?</summary>
+                    <div class="faq__content">
+                        <p>
+                            Depende del tamaño y la complejidad. Proyectos pequeños pueden salir en 24–48h.
+                            Lotes o piezas grandes pueden tomar de 3 a 14 días.
+                        </p>
+                    </div>
+                </details>
+
+                <details class="faq__item card">
+                    <summary>¿Pueden pintar o dar acabado “premium”?</summary>
+                    <div class="faq__content">
+                        <p>
+                            Sí. Ofrecemos post-proceso: lijado, imprimación, pintura y barniz. También ensamblaje si son
+                            varias piezas.
+                        </p>
+                    </div>
+                </details>
+
+                <details class="faq__item card">
+                    <summary>¿Cómo calculan el precio?</summary>
+                    <div class="faq__content">
+                        <p>
+                            Por material, tiempo de impresión, complejidad, post-proceso y urgencia.
+                            Te enviamos una cotización clara antes de producir.
+                        </p>
+                    </div>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contacto">
+        <div class="container contact__grid">
+            <div class="contact__info card">
+                <h2>Contacto</h2>
+                <p class="muted">Escríbenos y cuéntanos tu idea. Respondemos rápido.</p>
+
+                <div class="contact__rows">
+                    <div class="row">
+                        <span class="k">📍</span>
+                        <div>
+                            <strong>Ubicación</strong>
+                            <div class="muted">Tu ciudad, País</div>
+                        </div>
+                    </div>
+
+                    <div class="row">
+                        <span class="k">📞</span>
+                        <div>
+                            <strong>WhatsApp</strong>
+                            <div class="muted">+591 XXX XXX XX</div>
+                        </div>
+                    </div>
+
+                    <div class="row">
+                        <span class="k">✉️</span>
+                        <div>
+                            <strong>Email</strong>
+                            <div class="muted">contacto@legado3d.com</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact__social">
+                    <a class="btn btn--ghost" href="#">Instagram</a>
+                    <a class="btn btn--ghost" href="#">TikTok</a>
+                    <a class="btn btn--ghost" href="#">YouTube</a>
+                </div>
+
+                <div class="mini redline">
+                    <strong>Tip</strong>
+                    <p class="muted">Para cotizar más rápido, envía: medidas + referencia + uso.</p>
+                </div>
+            </div>
+
+            <div class="card card--form">
+                <div class="card__head">
+                    <h2>¿Dónde estamos?</h2>
+                    <div>
+                        <strong>Legado 3D</strong>
+                        <p class="muted">📍 Tu ciudad • Tu dirección (editable)</p>
+                    </div>
+                    <div class="map card">
+                        <iframe loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+                                src="https://www.google.com/maps?q=Ibiza+Club+Bolivia/@-16.5292435,-68.1492595,17z/&output=embed"
+                                aria-label="Google Maps: Ibiza CLub Bolivia"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<!-- Footer -->
+<footer class="footer">
+    <div class="container footer__inner">
+        <div class="footer__brand">
+            <div class="brand brand--footer">
+                <span class="brand__mark"></span>
+                <strong>Legado 3D</strong>
+            </div>
+            <p class="muted">
+                Impresión 3D • Decoración • Prototipos • Piezas a medida
+            </p>
+        </div>
+
+        <div class="footer__links">
+            <a href="#servicios">Servicios</a>
+            <a href="#trabajos">Trabajos</a>
+            <a href="#faq">FAQ</a>
+            <a href="#contacto">Contacto</a>
+        </div>
+
+        <div class="footer__meta muted">
+            © <span id="year"></span> Legado 3D. Todos los derechos reservados.
+        </div>
+    </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
+
